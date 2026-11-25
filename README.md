@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/tag/v0.9.6">
-    <img alt="Latest release" src="https://img.shields.io/badge/Latest%20Release-v0.9.6-00d5ff?style=for-the-badge">
+  <a href="https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/tag/v1.0.0">
+    <img alt="Latest release" src="https://img.shields.io/badge/Latest%20Release-v1.0.0-00d5ff?style=for-the-badge">
   </a>
-  <a href="https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/download/v0.9.6/FLAtlas-Savegame-Editor-v0.9.6-windows-x64.zip">
+  <a href="https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/download/v1.0.0/FLAtlas-Savegame-Editor-v1.0.0-windows-x64.zip">
     <img alt="Download Windows x64" src="https://img.shields.io/badge/Download-Windows%20x64-1f8cff?style=for-the-badge">
   </a>
   <a href="https://www.moddb.com/games/freelancer/downloads/flatlas-savegame-editor">
@@ -32,12 +32,13 @@
 
 | Build | Best for | Download |
 | --- | --- | --- |
-| **Windows x64** | Most Windows PCs | [FLAtlas-Savegame-Editor-v0.9.6-windows-x64.zip](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/download/v0.9.6/FLAtlas-Savegame-Editor-v0.9.6-windows-x64.zip) |
-| **Windows ARM64** | ARM-based Windows devices | [FLAtlas-Savegame-Editor-v0.9.6-windows-arm64.zip](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/download/v0.9.6/FLAtlas-Savegame-Editor-v0.9.6-windows-arm64.zip) |
-| **Release page** | Changelog, checksums, older builds | [GitHub Releases](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/tag/v0.9.6) |
+| **Windows x64** | Most Windows PCs | [FLAtlas-Savegame-Editor-v1.0.0-windows-x64.zip](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/download/v1.0.0/FLAtlas-Savegame-Editor-v1.0.0-windows-x64.zip) |
+| **Windows ARM64** | ARM-based Windows devices | [FLAtlas-Savegame-Editor-v1.0.0-windows-arm64.zip](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/download/v1.0.0/FLAtlas-Savegame-Editor-v1.0.0-windows-arm64.zip) |
+| **Linux x64** | 64-bit Linux desktops | [FLAtlas-Savegame-Editor-v1.0.0-linux-x64.tar.gz](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/download/v1.0.0/FLAtlas-Savegame-Editor-v1.0.0-linux-x64.tar.gz) |
+| **Release page** | Changelog, checksums, older builds | [GitHub Releases](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/tag/v1.0.0) |
 | **ModDB mirror** | Freelancer community download page | [FL Atlas Savegame Editor on ModDB](https://www.moddb.com/games/freelancer/downloads/flatlas-savegame-editor) |
 
-Download the ZIP, extract it to a folder, and start the editor from the extracted folder.
+Download the archive, extract it to a folder, and start the editor from the extracted folder (`FLAtlas.SGE.Avalonia.exe` on Windows, `FLAtlas.SGE.Avalonia` on Linux). Existing installations update themselves through the built-in updater.
 
 ## What It Does
 
@@ -47,11 +48,13 @@ The editor reads game data from your selected Freelancer or mod installation, so
 
 ## Features
 
-- Edit credits, rank, description, current system, current base, player faction, and Trent appearance.
+- Edit credits, rank, description, current system, current base, and player faction.
+- Design Trent with a character editor: body, head and hands with a live 3D preview that is assembled like in the game, plus search, gender filters and costume templates.
 - Inspect and adjust ship setup, core components, equipment entries, hardpoints, weapons, shields, thrusters, cargo, and commodities.
 - Work with reputation, discovered objects, visited systems, locked gates, and Freelancer universe data.
 - Resolve labels from vanilla Freelancer, Freelancer HD Edition, and modded installations.
 - Validate savegames and keep unresolved or unknown rows visible instead of silently discarding them.
+- Expert tab: edit the decrypted savegame as plain text through the same preview, backup and encryption path, and look up every game data nickname with its Freelancer hash for manual file editing.
 
 ## Safety
 

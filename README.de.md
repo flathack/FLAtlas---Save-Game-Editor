@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/tag/v0.9.6">
-    <img alt="Aktuelles Release" src="https://img.shields.io/badge/Aktuelles%20Release-v0.9.6-00d5ff?style=for-the-badge">
+  <a href="https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/tag/v1.0.0">
+    <img alt="Aktuelles Release" src="https://img.shields.io/badge/Aktuelles%20Release-v1.0.0-00d5ff?style=for-the-badge">
   </a>
-  <a href="https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/download/v0.9.6/FLAtlas-Savegame-Editor-v0.9.6-windows-x64.zip">
+  <a href="https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/download/v1.0.0/FLAtlas-Savegame-Editor-v1.0.0-windows-x64.zip">
     <img alt="Windows x64 herunterladen" src="https://img.shields.io/badge/Download-Windows%20x64-1f8cff?style=for-the-badge">
   </a>
   <a href="https://www.moddb.com/games/freelancer/downloads/flatlas-savegame-editor">
@@ -32,12 +32,13 @@
 
 | Build | Geeignet für | Download |
 | --- | --- | --- |
-| **Windows x64** | Die meisten Windows-PCs | [FLAtlas-Savegame-Editor-v0.9.6-windows-x64.zip](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/download/v0.9.6/FLAtlas-Savegame-Editor-v0.9.6-windows-x64.zip) |
-| **Windows ARM64** | Windows-Geräte mit ARM-Prozessor | [FLAtlas-Savegame-Editor-v0.9.6-windows-arm64.zip](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/download/v0.9.6/FLAtlas-Savegame-Editor-v0.9.6-windows-arm64.zip) |
-| **Release-Seite** | Changelog, Prüfsummen und ältere Builds | [GitHub Releases](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/tag/v0.9.6) |
+| **Windows x64** | Die meisten Windows-PCs | [FLAtlas-Savegame-Editor-v1.0.0-windows-x64.zip](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/download/v1.0.0/FLAtlas-Savegame-Editor-v1.0.0-windows-x64.zip) |
+| **Windows ARM64** | Windows-Geräte mit ARM-Prozessor | [FLAtlas-Savegame-Editor-v1.0.0-windows-arm64.zip](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/download/v1.0.0/FLAtlas-Savegame-Editor-v1.0.0-windows-arm64.zip) |
+| **Linux x64** | 64-Bit-Linux-Desktops | [FLAtlas-Savegame-Editor-v1.0.0-linux-x64.tar.gz](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/download/v1.0.0/FLAtlas-Savegame-Editor-v1.0.0-linux-x64.tar.gz) |
+| **Release-Seite** | Changelog, Prüfsummen und ältere Builds | [GitHub Releases](https://github.com/flathack/FLAtlas---Save-Game-Editor/releases/tag/v1.0.0) |
 | **ModDB-Spiegel** | Freelancer-Community-Downloadseite | [FL Atlas Savegame Editor auf ModDB](https://www.moddb.com/games/freelancer/downloads/flatlas-savegame-editor) |
 
-Lade die ZIP-Datei herunter, entpacke sie in einen Ordner und starte den Editor aus diesem Ordner.
+Lade das Archiv herunter, entpacke es in einen Ordner und starte den Editor aus diesem Ordner (`FLAtlas.SGE.Avalonia.exe` unter Windows, `FLAtlas.SGE.Avalonia` unter Linux). Bestehende Installationen aktualisieren sich über den eingebauten Updater.
 
 ## Was macht das Tool?
 
@@ -47,11 +48,13 @@ Der Editor liest Spieldaten aus deiner ausgewählten Freelancer- oder Mod-Instal
 
 ## Funktionen
 
-- Credits, Rang, Beschreibung, aktuelles System, aktuelle Basis, Spielerfraktion und Trent-Aussehen bearbeiten.
+- Credits, Rang, Beschreibung, aktuelles System, aktuelle Basis und Spielerfraktion bearbeiten.
+- Trent im Charakter-Editor gestalten: Körper, Kopf und Hände mit einer 3D-Live-Vorschau, die wie im Spiel zusammengesetzt wird, dazu Suche, Geschlechterfilter und Kostümvorlagen.
 - Schiff-Setup, Kernkomponenten, Equipment-Einträge, Hardpoints, Waffen, Schilde, Thruster, Cargo und Waren ansehen und anpassen.
 - Rufwerte, entdeckte Objekte, besuchte Systeme, gesperrte Gates und Freelancer-Universumsdaten bearbeiten.
 - Namen und Labels aus Vanilla Freelancer, Freelancer HD Edition und Mod-Installationen auflösen.
 - Savegames validieren und unbekannte oder unaufgelöste Einträge sichtbar halten, statt sie still zu verwerfen.
+- Expert-Tab: das entschlüsselte Savegame als Text bearbeiten, über denselben Weg mit Vorschau, Backup und Verschlüsselung, und alle Nicknames der Spieldaten mit ihrem Freelancer-Hash nachschlagen, um Dateien von Hand zu bearbeiten.
 
 ## Sicherheit
 
